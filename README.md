@@ -38,6 +38,3 @@ I work mainly with Python, C/C#, .NET, web technologies, and tools like Git/GitH
 
 ## Connect with me 🌐
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/klara-stankovic/)
-
-
-*“Code is like humour. When you have to explain it, it’s bad.”* 😄 
