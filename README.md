@@ -2,9 +2,9 @@
 
 
 ## About me 🎓
-I am a third-year computer science student at FERIT Osijek (Software Engineering minor) with a strong interest in building practical software and exploring where IT meets finance and business.
+I am a 1st-year Master's student in Data Science at FERIT Osijek, holding a Bachelor's degree in Software Engineering.
 
-I work mainly with Python, C/C#, .NET, web technologies, and tools like Git/GitHub and Visual Studio, and I am preparing to use Django, PyTorch, and scikit‑learn in upcoming thesis work.
+Passionate about building practical software at the intersection of IT, finance, and business development. Currently expanding my knowledge into Cybersecurity and Mainframe technologies.
 
 ##  Tech stack 💻 
 **Languages:**
